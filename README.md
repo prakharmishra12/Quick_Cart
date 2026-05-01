@@ -1,0 +1,3 @@
+Quick Cart is a modern full-stack e-commerce web application built using Next.js and MongoDB. It offers a seamless shopping experience with features like secure user authentication, product management, and real-time cart functionality. The application is designed with a responsive and user-friendly interface to ensure smooth usage across all devices.
+
+It also integrates Cloudinary for efficient image storage and management. With an optimized frontend and backend architecture, Quick Cart delivers fast performance, scalability, and reliability. This project demonstrates practical implementation of full-stack development concepts and modern web technologies for building robust and scalable applications.
